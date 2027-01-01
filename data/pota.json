@@ -1,10 +1,10 @@
 {
   "callsign": "K5KAZ",
-  "updatedAt": "2026-12-31T13:13:13.493166+00:00",
+  "updatedAt": "2027-01-01T13:44:34.820500+00:00",
   "stats": {
-    "activations": 247,
+    "activations": 248,
     "parks": 72,
-    "qsos": 5806,
+    "qsos": 5822,
     "states": 17
   },
   "parks": [
